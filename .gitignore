@@ -26,3 +26,6 @@ dist
 
 # Local-only compose override
 docker-compose.gratheon.yml
+
+# Example lockfiles
+examples/**/package-lock.json
