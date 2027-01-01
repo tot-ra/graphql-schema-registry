@@ -425,7 +425,6 @@ Current maintainer - [@tot-ra](https://github.com/tot-ra). Mention in PR, if it 
 
 Original internal mission that resulted in this project going live:
 
-- [aleksandergasna](https://github.com/aleksandergasna)
 - [ErikSchults](https://github.com/ErikSchults)
 - [LexSwed](https://github.com/LexSwed)
 
